@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+export const metadata: Metadata = { title: "Festive season archive", robots: { index: false, follow: true } };
+export default function Festive(){return <section className="archive-page section-pad"><span className="eyebrow">Archived page</span><h1>Midnight in New Orleans</h1><p className="archive-date">December 31 · 2024/25 festive campaign</p><p>The previous NOLA site still exposes this seasonal page. It promoted a specially curated festive menu, handcrafted cocktails, live entertainment, a midnight bubbly toast, and a City Walk view of Burj Khalifa fireworks, with no minimum spend.</p><p>This redesign keeps the legacy URL alive for migration safety without presenting an expired campaign as current.</p><Link className="btn btn-red" href="/whats-on">See current happenings</Link></section>}

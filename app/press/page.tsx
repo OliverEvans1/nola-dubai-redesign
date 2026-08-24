@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { links, press } from "@/lib/site-data";
+export const metadata: Metadata = { title: "Press", description: "Selected NOLA Dubai press coverage." };
+export default function Press(){ return <><section className="page-hero press-hero"><div><span className="eyebrow light">Press & buzz</span><h1>People have been talking.</h1><p>A cleaner on-site index of the NOLA coverage currently surfaced through the M Management buzz archive.</p></div></section><section className="press-grid section-pad">{press.map(([title,publisher],i)=><article key={title} className={`press-card pc-${i%4}`}><span>{String(i+1).padStart(2,"0")}</span><h2>{title}</h2><p>{publisher}</p></article>)}</section><section className="source-link section-pad"><a className="btn btn-ink" href={links.external.buzz} target="_blank" rel="noreferrer">Open full buzz archive ↗</a></section></>; }
